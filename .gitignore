@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+*.log
+
+# local run output
+/data/
+/out/
+
+# scratch artifacts
+/tmp_*

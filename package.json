@@ -1,0 +1,26 @@
+{
+  "name": "airline-trend-discovery",
+  "version": "0.1.0",
+  "description": "Read-only travel intelligence pipeline that surfaces emerging trends from public Reddit discussions in the points, miles, airline, hotel, and travel communities.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "discover": "node src/main.js --once",
+    "check-auth": "node src/main.js --check-auth"
+  },
+  "keywords": [
+    "reddit",
+    "travel",
+    "airline",
+    "miles",
+    "points",
+    "trends",
+    "read-only"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
