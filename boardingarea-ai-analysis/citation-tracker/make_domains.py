@@ -26,7 +26,8 @@ DOMAINS_PATH = HERE / "domains.json"
 
 
 def titleize(domain: str) -> str:
-    stem = domain.split(".")[0]
+    labels = [l for l in domain.split(".") if l not in {"www", "blog"}]
+    stem = labels[0] if labels else domain.split(".")[0]
     return stem.replace("-", " ").replace("_", " ").title()
 
 

@@ -330,18 +330,32 @@ class Bucketer:
 
     def bucket(self, url: str) -> tuple[str, str]:
         """Return (bucket, identity). Ours keeps the full host as identity so
-        hosted *.boardingarea.com blogs stay distinguishable."""
+        hosted *.boardingarea.com blogs stay distinguishable. Roster entries
+        may themselves be subdomains (blog.wandr.me), so match the full host,
+        the registrable domain, and parent-domain suffixes."""
         host, reg = full_host(url), registrable_domain(url)
-        if reg in self.ours or any(host == w or host.endswith("." + w) for w in self.wildcards):
-            return "ours", host if any(host.endswith("." + w) for w in self.wildcards) else reg
+        if host in self.ours:
+            return "ours", host
+        if reg in self.ours:
+            return "ours", reg
+        for domain in self.ours:
+            if host.endswith("." + domain):
+                return "ours", domain
+        if any(host == w or host.endswith("." + w) for w in self.wildcards):
+            return "ours", host
         if reg in self.competitors:
             return self.competitors[reg], reg
         return self.other, reg
+
+    # Aliases too generic to be evidence of a brand mention.
+    GENERIC_ALIASES = {"blog", "travel", "miles", "points", "the"}
 
     def uncited_mentions(self, text: str, cited_domains: set[str]) -> set[str]:
         found = set()
         lowered = text.lower()
         for alias, domain in self.our_aliases.items():
+            if len(alias) < 4 or alias in self.GENERIC_ALIASES:
+                continue
             if domain in cited_domains:
                 continue
             if re.search(rf"(?<![a-z0-9]){re.escape(alias)}(?![a-z0-9])", lowered):
