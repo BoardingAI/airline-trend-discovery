@@ -416,46 +416,59 @@ def cmd_run(args: argparse.Namespace) -> None:
             sys.exit("Aborted.")
 
     run_date = args.date
-    done = skipped = failed = 0
+    models = {
+        "openai": OPENAI_MODEL,
+        "perplexity": PERPLEXITY_MODEL,
+        "gemini": GEMINI_MODEL,
+        "anthropic": ANTHROPIC_MODEL,
+    }
+    jobs, skipped = [], 0
     for engine in engines:
         for prompt in prompts:
             for rep in range(1, args.reps + 1):
                 path = raw_path(run_date, engine, prompt["id"], rep)
                 if path.exists():
                     skipped += 1
-                    continue
-                print(f"  [{engine}] {prompt['id']} rep {rep}: {prompt['text']!r}")
-                try:
-                    raw = call_with_retry(engine, prompt["text"])
-                except RuntimeError as exc:
-                    print(f"    giving up: {exc}")
-                    failed += 1
-                    continue
-                path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(
-                    json.dumps(
-                        {
-                            "run_date": run_date,
-                            "engine": engine,
-                            "model": {
-                                "openai": OPENAI_MODEL,
-                                "perplexity": PERPLEXITY_MODEL,
-                                "gemini": GEMINI_MODEL,
-                                "anthropic": ANTHROPIC_MODEL,
-                            }[engine],
-                            "prompt_id": prompt["id"],
-                            "prompt_text": prompt["text"],
-                            "category": prompt["category"],
-                            "rep": rep,
-                            "fetched_at": datetime.now(timezone.utc).isoformat(),
-                            "raw": raw,
-                        },
-                        indent=2,
-                        default=str,
-                    )
-                )
+                else:
+                    jobs.append((engine, prompt, rep, path))
+
+    def do_one(job):
+        engine, prompt, rep, path = job
+        raw = call_with_retry(engine, prompt["text"])
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(
+            json.dumps(
+                {
+                    "run_date": run_date,
+                    "engine": engine,
+                    "model": models[engine],
+                    "prompt_id": prompt["id"],
+                    "prompt_text": prompt["text"],
+                    "category": prompt["category"],
+                    "rep": rep,
+                    "fetched_at": datetime.now(timezone.utc).isoformat(),
+                    "raw": raw,
+                },
+                indent=2,
+                default=str,
+            )
+        )
+
+    workers = max(1, int(os.environ.get("TRACKER_CONCURRENCY", "6")))
+    done = failed = 0
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {pool.submit(do_one, job): job for job in jobs}
+        for future in as_completed(futures):
+            engine, prompt, rep, _path = futures[future]
+            try:
+                future.result()
                 done += 1
-                time.sleep(SECONDS_BETWEEN_CALLS)
+                print(f"  [{done + failed}/{len(jobs)}] [{engine}] {prompt['id']} rep {rep} ok")
+            except Exception as exc:  # noqa: BLE001
+                failed += 1
+                print(f"  [{done + failed}/{len(jobs)}] [{engine}] {prompt['id']} rep {rep} FAILED: {exc}")
 
     print(f"\nRun {run_date}: {done} new responses, {skipped} cached, {failed} failed.")
     if done or skipped:

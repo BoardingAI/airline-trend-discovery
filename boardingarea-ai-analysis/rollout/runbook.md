@@ -2,6 +2,8 @@
 
 Generated from boardingarea_robots_audit_v3.xlsx and BoardingArea_POLICY_BA-3.1_files.zip (cross-checked: 100 sites in both, 0 discrepancies).
 
+**Method column is advisory.** Deployment is partly manual (Cyberduck, the Yoast file editor, or a WP file-manager plugin depending on the site); Phase 3 verifies the live file regardless of how it got there. Track progress in runbook.csv's `deployed` column.
+
 ## Pile sizes
 
 - **SKIP**: 2
