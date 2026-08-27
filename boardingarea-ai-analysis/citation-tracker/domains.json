@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "description": "Domain buckets for citation scoring. STATUS: the 'ours' list below is a STARTER LIST assembled from public knowledge of the BoardingArea network and has NOT been verified against the official roster. Replace it with the official ~95 domain list before the baseline run: paste the list into network-domains.txt and run `python make_domains.py network-domains.txt`. Any subdomain of boardingarea.com is always counted as ours via the wildcard rule, so hosted blogs are covered even if not listed individually.",
+    "ours_is_placeholder": true,
+    "wildcard_ours": ["boardingarea.com"],
+    "version": 1
+  },
+  "ours": {
+    "boardingarea.com": { "name": "BoardingArea (hub + hosted blogs)", "aliases": ["BoardingArea"] },
+    "onemileatatime.com": { "name": "One Mile at a Time", "aliases": ["One Mile at a Time", "OMAAT"] },
+    "viewfromthewing.com": { "name": "View from the Wing", "aliases": ["View from the Wing"] },
+    "liveandletsfly.com": { "name": "Live and Let's Fly", "aliases": ["Live and Let's Fly"] },
+    "paddleyourownkanoo.com": { "name": "Paddle Your Own Kanoo", "aliases": ["Paddle Your Own Kanoo"] },
+    "livefromalounge.com": { "name": "Live From A Lounge", "aliases": ["Live From A Lounge"] },
+    "rewardscanada.ca": { "name": "Rewards Canada", "aliases": ["Rewards Canada"] },
+    "frequentflyerbonuses.com": { "name": "Frequent Flyer Bonuses", "aliases": ["Frequent Flyer Bonuses"] },
+    "pointswithacrew.com": { "name": "Points With a Crew", "aliases": ["Points With a Crew"] },
+    "travelcodex.com": { "name": "Travel Codex", "aliases": ["Travel Codex"] },
+    "yourmileagemayvary.net": { "name": "Your Mileage May Vary", "aliases": ["Your Mileage May Vary"] },
+    "thegatewithbriancohen.com": { "name": "The Gate with Brian Cohen", "aliases": ["The Gate with Brian Cohen", "The Gate"] },
+    "pizzainmotion.com": { "name": "Pizza in Motion", "aliases": ["Pizza in Motion"] }
+  },
+  "competitors": {
+    "thepointsguy.com": { "bucket": "thepointsguy", "aliases": ["The Points Guy", "TPG"] },
+    "nerdwallet.com": { "bucket": "nerdwallet", "aliases": ["NerdWallet"] },
+    "bankrate.com": { "bucket": "bankrate", "aliases": ["Bankrate"] },
+    "upgradedpoints.com": { "bucket": "upgradedpoints", "aliases": ["Upgraded Points"] },
+    "reddit.com": { "bucket": "reddit", "aliases": ["Reddit", "r/awardtravel", "r/creditcards", "r/churning"] }
+  },
+  "other_bucket": "other"
+}

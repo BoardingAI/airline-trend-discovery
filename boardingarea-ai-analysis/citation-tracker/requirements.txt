@@ -1,0 +1,9 @@
+# Scoring / charts (always needed)
+openpyxl>=3.1
+matplotlib>=3.8
+
+# Engine SDKs (install only the ones you have keys for)
+openai>=1.60          # OpenAI Responses API with web_search
+anthropic>=1.0        # Anthropic API with web search tool
+google-genai>=1.0     # Google Gemini with Google Search grounding
+requests>=2.31        # Perplexity API (plain HTTPS)
