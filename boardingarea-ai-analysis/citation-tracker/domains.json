@@ -1,0 +1,655 @@
+{
+  "_meta": {
+    "description": "Domain buckets for citation scoring. STATUS: the 'ours' list below is a STARTER LIST assembled from public knowledge of the BoardingArea network and has NOT been verified against the official roster. Replace it with the official ~95 domain list before the baseline run: paste the list into network-domains.txt and run `python make_domains.py network-domains.txt`. Any subdomain of boardingarea.com is always counted as ours via the wildcard rule, so hosted blogs are covered even if not listed individually.",
+    "ours_is_placeholder": false,
+    "wildcard_ours": [
+      "boardingarea.com"
+    ],
+    "version": 3
+  },
+  "ours": {
+    "2paxfly.com": {
+      "name": "2Paxfly",
+      "aliases": [
+        "2Paxfly"
+      ]
+    },
+    "altitudeyes.com": {
+      "name": "Altitudeyes",
+      "aliases": [
+        "Altitudeyes"
+      ]
+    },
+    "andystravelblog.com": {
+      "name": "Andystravelblog",
+      "aliases": [
+        "Andystravelblog"
+      ]
+    },
+    "angelinatravels.boardingarea.com": {
+      "name": "Angelinatravels",
+      "aliases": [
+        "Angelinatravels"
+      ]
+    },
+    "atxjetsetter.com": {
+      "name": "Atxjetsetter",
+      "aliases": [
+        "Atxjetsetter"
+      ]
+    },
+    "baldthoughts.boardingarea.com": {
+      "name": "Baldthoughts",
+      "aliases": [
+        "Baldthoughts"
+      ]
+    },
+    "blog.frequentflyerbonuses.com": {
+      "name": "Frequentflyerbonuses",
+      "aliases": [
+        "Frequentflyerbonuses"
+      ]
+    },
+    "blog.wandr.me": {
+      "name": "Wandr",
+      "aliases": [
+        "Wandr"
+      ]
+    },
+    "boardingarea.com": {
+      "name": "Boardingarea",
+      "aliases": [
+        "Boardingarea"
+      ]
+    },
+    "bougiemiles.com": {
+      "name": "Bougiemiles",
+      "aliases": [
+        "Bougiemiles"
+      ]
+    },
+    "cboardinggroup.com": {
+      "name": "Cboardinggroup",
+      "aliases": [
+        "Cboardinggroup"
+      ]
+    },
+    "coworkaholic.com": {
+      "name": "Coworkaholic",
+      "aliases": [
+        "Coworkaholic"
+      ]
+    },
+    "dealswelike.com": {
+      "name": "Dealswelike",
+      "aliases": [
+        "Dealswelike"
+      ]
+    },
+    "duocaish.com": {
+      "name": "Duocaish",
+      "aliases": [
+        "Duocaish"
+      ]
+    },
+    "economondo.com": {
+      "name": "Economondo",
+      "aliases": [
+        "Economondo"
+      ]
+    },
+    "economyclassandbeyond.boardingarea.com": {
+      "name": "Economyclassandbeyond",
+      "aliases": [
+        "Economyclassandbeyond"
+      ]
+    },
+    "eyeoftheflyer.com": {
+      "name": "Eyeoftheflyer",
+      "aliases": [
+        "Eyeoftheflyer"
+      ]
+    },
+    "flyanddine.boardingarea.com": {
+      "name": "Flyanddine",
+      "aliases": [
+        "Flyanddine"
+      ]
+    },
+    "flymiler.boardingarea.com": {
+      "name": "Flymiler",
+      "aliases": [
+        "Flymiler"
+      ]
+    },
+    "flywithmoxie.com": {
+      "name": "Flywithmoxie",
+      "aliases": [
+        "Flywithmoxie"
+      ]
+    },
+    "frequentlyflying.boardingarea.com": {
+      "name": "Frequentlyflying",
+      "aliases": [
+        "Frequentlyflying"
+      ]
+    },
+    "frequentmiler.com": {
+      "name": "Frequentmiler",
+      "aliases": [
+        "Frequentmiler"
+      ]
+    },
+    "fromhomeandback.com": {
+      "name": "Fromhomeandback",
+      "aliases": [
+        "Fromhomeandback"
+      ]
+    },
+    "fromthetraytable.com": {
+      "name": "Fromthetraytable",
+      "aliases": [
+        "Fromthetraytable"
+      ]
+    },
+    "godsavethepoints.com": {
+      "name": "Godsavethepoints",
+      "aliases": [
+        "Godsavethepoints"
+      ]
+    },
+    "grabamile.boardingarea.com": {
+      "name": "Grabamile",
+      "aliases": [
+        "Grabamile"
+      ]
+    },
+    "hawaiicalling.com": {
+      "name": "Hawaiicalling",
+      "aliases": [
+        "Hawaiicalling"
+      ]
+    },
+    "heelsfirsttravel.boardingarea.com": {
+      "name": "Heelsfirsttravel",
+      "aliases": [
+        "Heelsfirsttravel"
+      ]
+    },
+    "ingenierodemillas.com": {
+      "name": "Ingenierodemillas",
+      "aliases": [
+        "Ingenierodemillas"
+      ]
+    },
+    "johnthewanderer.com": {
+      "name": "Johnthewanderer",
+      "aliases": [
+        "Johnthewanderer"
+      ]
+    },
+    "joshtrips.com": {
+      "name": "Joshtrips",
+      "aliases": [
+        "Joshtrips"
+      ]
+    },
+    "lechicgeek.boardingarea.com": {
+      "name": "Lechicgeek",
+      "aliases": [
+        "Lechicgeek"
+      ]
+    },
+    "liveandletsfly.com": {
+      "name": "Liveandletsfly",
+      "aliases": [
+        "Liveandletsfly"
+      ]
+    },
+    "livefromalounge.com": {
+      "name": "Livefromalounge",
+      "aliases": [
+        "Livefromalounge"
+      ]
+    },
+    "loyaltytraveler.boardingarea.com": {
+      "name": "Loyaltytraveler",
+      "aliases": [
+        "Loyaltytraveler"
+      ]
+    },
+    "magicofmiles.com": {
+      "name": "Magicofmiles",
+      "aliases": [
+        "Magicofmiles"
+      ]
+    },
+    "michaelwtravels.boardingarea.com": {
+      "name": "Michaelwtravels",
+      "aliases": [
+        "Michaelwtravels"
+      ]
+    },
+    "mikeabordo.boardingarea.com": {
+      "name": "Mikeabordo",
+      "aliases": [
+        "Mikeabordo"
+      ]
+    },
+    "milesforfamily.com": {
+      "name": "Milesforfamily",
+      "aliases": [
+        "Milesforfamily"
+      ]
+    },
+    "milesquest.com": {
+      "name": "Milesquest",
+      "aliases": [
+        "Milesquest"
+      ]
+    },
+    "milestogo.boardingarea.com": {
+      "name": "Milestogo",
+      "aliases": [
+        "Milestogo"
+      ]
+    },
+    "milestomemories.com": {
+      "name": "Milestomemories",
+      "aliases": [
+        "Milestomemories"
+      ]
+    },
+    "modhop.com": {
+      "name": "Modhop",
+      "aliases": [
+        "Modhop"
+      ]
+    },
+    "monkeymiles.boardingarea.com": {
+      "name": "Monkeymiles",
+      "aliases": [
+        "Monkeymiles"
+      ]
+    },
+    "moredotsmorelines.com": {
+      "name": "Moredotsmorelines",
+      "aliases": [
+        "Moredotsmorelines"
+      ]
+    },
+    "nerdkatravel.com": {
+      "name": "Nerdkatravel",
+      "aliases": [
+        "Nerdkatravel"
+      ]
+    },
+    "nomascoach.boardingarea.com": {
+      "name": "Nomascoach",
+      "aliases": [
+        "Nomascoach"
+      ]
+    },
+    "nonstoppoints.com": {
+      "name": "Nonstoppoints",
+      "aliases": [
+        "Nonstoppoints"
+      ]
+    },
+    "nowboarding.boardingarea.com": {
+      "name": "Nowboarding",
+      "aliases": [
+        "Nowboarding"
+      ]
+    },
+    "noworkalltravel.com": {
+      "name": "Noworkalltravel",
+      "aliases": [
+        "Noworkalltravel"
+      ]
+    },
+    "offthebeatenpoints.com": {
+      "name": "Offthebeatenpoints",
+      "aliases": [
+        "Offthebeatenpoints"
+      ]
+    },
+    "onemileatatime.com": {
+      "name": "Onemileatatime",
+      "aliases": [
+        "Onemileatatime"
+      ]
+    },
+    "outandout.boardingarea.com": {
+      "name": "Outandout",
+      "aliases": [
+        "Outandout"
+      ]
+    },
+    "paddleyourownkanoo.com": {
+      "name": "Paddleyourownkanoo",
+      "aliases": [
+        "Paddleyourownkanoo"
+      ]
+    },
+    "pinterpoin.com": {
+      "name": "Pinterpoin",
+      "aliases": [
+        "Pinterpoin"
+      ]
+    },
+    "pizzainmotion.boardingarea.com": {
+      "name": "Pizzainmotion",
+      "aliases": [
+        "Pizzainmotion"
+      ]
+    },
+    "planelyalex.com": {
+      "name": "Planelyalex",
+      "aliases": [
+        "Planelyalex"
+      ]
+    },
+    "planensimple.boardingarea.com": {
+      "name": "Planensimple",
+      "aliases": [
+        "Planensimple"
+      ]
+    },
+    "pointalize.com": {
+      "name": "Pointalize",
+      "aliases": [
+        "Pointalize"
+      ]
+    },
+    "pointmetotheplane.boardingarea.com": {
+      "name": "Pointmetotheplane",
+      "aliases": [
+        "Pointmetotheplane"
+      ]
+    },
+    "pointshogger.com": {
+      "name": "Pointshogger",
+      "aliases": [
+        "Pointshogger"
+      ]
+    },
+    "pointsmag.com": {
+      "name": "Pointsmag",
+      "aliases": [
+        "Pointsmag"
+      ]
+    },
+    "pointsmath.com": {
+      "name": "Pointsmath",
+      "aliases": [
+        "Pointsmath"
+      ]
+    },
+    "pointsmilesandbling.com": {
+      "name": "Pointsmilesandbling",
+      "aliases": [
+        "Pointsmilesandbling"
+      ]
+    },
+    "pointsmilesandmartinis.boardingarea.com": {
+      "name": "Pointsmilesandmartinis",
+      "aliases": [
+        "Pointsmilesandmartinis"
+      ]
+    },
+    "pointstobemade.com": {
+      "name": "Pointstobemade",
+      "aliases": [
+        "Pointstobemade"
+      ]
+    },
+    "pointswithacrew.com": {
+      "name": "Pointswithacrew",
+      "aliases": [
+        "Pointswithacrew"
+      ]
+    },
+    "pontospravoar.com": {
+      "name": "Pontospravoar",
+      "aliases": [
+        "Pontospravoar"
+      ]
+    },
+    "prior2boarding.com": {
+      "name": "Prior2Boarding",
+      "aliases": [
+        "Prior2Boarding"
+      ]
+    },
+    "rapidtravelchai.boardingarea.com": {
+      "name": "Rapidtravelchai",
+      "aliases": [
+        "Rapidtravelchai"
+      ]
+    },
+    "rikumiley.com": {
+      "name": "Rikumiley",
+      "aliases": [
+        "Rikumiley"
+      ]
+    },
+    "runningwithmiles.boardingarea.com": {
+      "name": "Runningwithmiles",
+      "aliases": [
+        "Runningwithmiles"
+      ]
+    },
+    "samchui.com": {
+      "name": "Samchui",
+      "aliases": [
+        "Samchui"
+      ]
+    },
+    "svenblogt.boardingarea.com": {
+      "name": "Svenblogt",
+      "aliases": [
+        "Svenblogt"
+      ]
+    },
+    "techfortravel.co.uk": {
+      "name": "Techfortravel",
+      "aliases": [
+        "Techfortravel"
+      ]
+    },
+    "thealviator.com": {
+      "name": "Thealviator",
+      "aliases": [
+        "Thealviator"
+      ]
+    },
+    "thebulkheadseat.com": {
+      "name": "Thebulkheadseat",
+      "aliases": [
+        "Thebulkheadseat"
+      ]
+    },
+    "thegatewithbriancohen.com": {
+      "name": "Thegatewithbriancohen",
+      "aliases": [
+        "Thegatewithbriancohen"
+      ]
+    },
+    "thepointsoflife.boardingarea.com": {
+      "name": "Thepointsoflife",
+      "aliases": [
+        "Thepointsoflife"
+      ]
+    },
+    "theshutterwhale.com": {
+      "name": "Theshutterwhale",
+      "aliases": [
+        "Theshutterwhale"
+      ]
+    },
+    "thetakeoffnap.com": {
+      "name": "Thetakeoffnap",
+      "aliases": [
+        "Thetakeoffnap"
+      ]
+    },
+    "thetravelersclub.boardingarea.com": {
+      "name": "Thetravelersclub",
+      "aliases": [
+        "Thetravelersclub"
+      ]
+    },
+    "thetravelsisters.com": {
+      "name": "Thetravelsisters",
+      "aliases": [
+        "Thetravelsisters"
+      ]
+    },
+    "travelafterfive.com": {
+      "name": "Travelafterfive",
+      "aliases": [
+        "Travelafterfive"
+      ]
+    },
+    "travelcodex.com": {
+      "name": "Travelcodex",
+      "aliases": [
+        "Travelcodex"
+      ]
+    },
+    "travelingformiles.com": {
+      "name": "Travelingformiles",
+      "aliases": [
+        "Travelingformiles"
+      ]
+    },
+    "travelpointsplaybook.com": {
+      "name": "Travelpointsplaybook",
+      "aliases": [
+        "Travelpointsplaybook"
+      ]
+    },
+    "travelupdate.com": {
+      "name": "Travelupdate",
+      "aliases": [
+        "Travelupdate"
+      ]
+    },
+    "travelwithgrant.boardingarea.com": {
+      "name": "Travelwithgrant",
+      "aliases": [
+        "Travelwithgrant"
+      ]
+    },
+    "ultimallamada.com": {
+      "name": "Ultimallamada",
+      "aliases": [
+        "Ultimallamada"
+      ]
+    },
+    "viajeromillero.com": {
+      "name": "Viajeromillero",
+      "aliases": [
+        "Viajeromillero"
+      ]
+    },
+    "viewfromthewing.com": {
+      "name": "Viewfromthewing",
+      "aliases": [
+        "Viewfromthewing"
+      ]
+    },
+    "viewsbygateaccess.com": {
+      "name": "Viewsbygateaccess",
+      "aliases": [
+        "Viewsbygateaccess"
+      ]
+    },
+    "voyageavance.global": {
+      "name": "Voyageavance",
+      "aliases": [
+        "Voyageavance"
+      ]
+    },
+    "wetravelthere.com": {
+      "name": "Wetravelthere",
+      "aliases": [
+        "Wetravelthere"
+      ]
+    },
+    "wildabouttravel.boardingarea.com": {
+      "name": "Wildabouttravel",
+      "aliases": [
+        "Wildabouttravel"
+      ]
+    },
+    "willrunformiles.boardingarea.com": {
+      "name": "Willrunformiles",
+      "aliases": [
+        "Willrunformiles"
+      ]
+    },
+    "wingtips.co.uk": {
+      "name": "Wingtips",
+      "aliases": [
+        "Wingtips"
+      ]
+    },
+    "youare.travel": {
+      "name": "Youare",
+      "aliases": [
+        "Youare"
+      ]
+    },
+    "youhavebeenupgraded.boardingarea.com": {
+      "name": "Youhavebeenupgraded",
+      "aliases": [
+        "Youhavebeenupgraded"
+      ]
+    },
+    "yourmileagemayvary.com": {
+      "name": "Yourmileagemayvary",
+      "aliases": [
+        "Yourmileagemayvary"
+      ]
+    }
+  },
+  "competitors": {
+    "thepointsguy.com": {
+      "bucket": "thepointsguy",
+      "aliases": [
+        "The Points Guy",
+        "TPG"
+      ]
+    },
+    "nerdwallet.com": {
+      "bucket": "nerdwallet",
+      "aliases": [
+        "NerdWallet"
+      ]
+    },
+    "bankrate.com": {
+      "bucket": "bankrate",
+      "aliases": [
+        "Bankrate"
+      ]
+    },
+    "upgradedpoints.com": {
+      "bucket": "upgradedpoints",
+      "aliases": [
+        "Upgraded Points"
+      ]
+    },
+    "reddit.com": {
+      "bucket": "reddit",
+      "aliases": [
+        "Reddit",
+        "r/awardtravel",
+        "r/creditcards",
+        "r/churning"
+      ]
+    }
+  },
+  "other_bucket": "other"
+}

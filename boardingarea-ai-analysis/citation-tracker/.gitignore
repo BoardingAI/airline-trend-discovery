@@ -1,0 +1,4 @@
+.env
+runs/
+network-domains.txt
+__pycache__/
